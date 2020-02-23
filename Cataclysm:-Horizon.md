@@ -10,7 +10,7 @@ Are you curious how your character might perceive the world around them? Zoom in
 
 ## Instructions
 
-Simply download and open the executable. If you're not on a supported system, check out the [README](https://github.com/CIB/cataclysm-horizon/blob/master/README.md) for build instructions. Once the application has loaded, you can select a tileset and a map directory and get going. The [Undead People Tileset](https://github.com/SomeDeadGuy/UndeadPeopleTileset) is highly recommended for an optimal experience.
+Simply download the executable from the [releases page](https://github.com/CIB/cataclysm-horizon/releases). If you're not on a supported system, check out the [README](https://github.com/CIB/cataclysm-horizon/blob/master/README.md) for build instructions. Once the application has loaded, you can select a tileset and a map directory and get going. The [Undead People Tileset](https://github.com/SomeDeadGuy/UndeadPeopleTileset) is highly recommended for an optimal experience.
 
 ### Presets
 
