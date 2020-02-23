@@ -17,6 +17,7 @@ You can even explore buildings from the inside. At the moment, though, furniture
 Are you curious how your character might perceive the world around them? Zoom in closer to the ground level and witness what your character might see. The outline of tall buildings towering in the distance might entice you to go and explore.
 
 ![](https://i.imgur.com/6xn043Z.png)
+![](https://i.imgur.com/BLzmADB.jpg)
 ![](https://i.imgur.com/rpmjITY.jpg)
 
 ## Instructions
