@@ -1,6 +1,6 @@
 Cataclysm: Horizon is an offline 3d visualizer and real time map viewer for your C:DDA maps.
 
-![](https://imgur.com/cVexjUi)
+![](https://i.imgur.com/cVexjUi.jpg)
 
 The world of C:DDA is vast and detailed. However, the game itself only allows the player to witness a small fraction of it at a time. This application remedies that by rendering your map into a huge 3d scene and allowing you to view entire landscapes all at once. The size of the visible scene is only limited by your RAM and GPU capabilities.
 
