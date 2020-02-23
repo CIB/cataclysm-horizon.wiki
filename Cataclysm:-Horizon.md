@@ -1,5 +1,7 @@
 Cataclysm: Horizon is an offline 3d visualizer and real time map viewer for your C:DDA maps.
 
+![](https://imgur.com/cVexjUi)
+
 The world of C:DDA is vast and detailed. However, the game itself only allows the player to witness a small fraction of it at a time. This application remedies that by rendering your map into a huge 3d scene and allowing you to view entire landscapes all at once. The size of the visible scene is only limited by your RAM and GPU capabilities.
 
 The 2d nature of the in-game renderer sometimes makes it hard to get a grasp of tall buildings. Horizon draws buildings fully in 3d, giving you a more intuitive grasp of their three dimensional layout. In combination with the [Undead People Tileset](https://github.com/SomeDeadGuy/UndeadPeopleTileset), cities now take on a lifelike form reminiscent of 3d city planning games like Cities: Skylines.
